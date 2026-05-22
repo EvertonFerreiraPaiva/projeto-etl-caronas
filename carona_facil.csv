@@ -1,0 +1,52 @@
+﻿id_viagem;data_viagem;motorista;origem;destino;valor;passageiro;pagamento;nota;status_reserva
+1;01/03/2026;Wesley;Itu;Sorocaba;25;João;PIX;2;Confirmada
+2;01/05/2026;Mariana;Campinas;São Paulo;40;Lucas;Cartão;4;Confirmada
+3;02/05/2026;Rafael;Itu;Jundiaí;35;Ana;Dinheiro;2;Finalizada
+3;02/05/2026;Rafael;Itu;Jundiaí;35;Ana;Dinheiro;2;Finalizada
+5;24/05/2026;Fernanda;Campinas;Indaiatuba;18;Julia;PIX;2;Confirmada
+6;10/03/2026;Mariana;São Paulo;Campinas;42;Bruno;Cartão;3;Finalizada
+6;10/03/2026;Mariana;São Paulo;Campinas;42;Bruno;Cartão;3;Finalizada
+8;12/06/2026;Carlos;Itu;Sorocaba;30;Felipe;Dinheiro;4;Finalizada
+9;09/05/2026;Fernanda;Indaiatuba;Campinas;12;Renata;PIX;1;Confirmada
+10;10/05/2026;Mariana;Campinas;São Paulo;23;Gustavo;Cartão;4;Finalizada
+11;11/05/2026;Prometheus;Itu;Sorocaba;24;Vinicius;PIX;5;Confirmada
+12;12/05/2026;Mariana;Campinas;São Paulo;26;Sergio;Cartão;2;Confirmada
+13;02/05/2026;Rafael;Itu;Jundiaí;27;Sergia;Dinheiro;;Finalizada
+14;02/05/2026;Arlindo;Sorocaba;Itu;28;Pedro;PIX;1;Cancelada
+15;03/05/2026;Fernanda;Campinas;Indaiatuba;29;Luiz;PIX;5;Confirmada
+16;03/05/2026;Mariana;São Paulo;Campinas;30;Gustavo;Cartão;3;Finalizada
+17;04/05/2026;Irineu;Jundiaí;Itu;10;Bruno;PIX;2;Confirmada
+18;04/05/2026;Jones;Itu;Sorocaba;11;Raul;Dinheiro;4;Finalizada
+19;01/05/2026;Rubeu;Indaiatuba;Campinas;12;Farancisco;PIX;5;Confirmada
+20;02/05/2026;Valdo;Campinas;São Paulo;14;Rosinha;Cartão;3;Finalizada
+21;10/05/2026;Wando;Itu;Sorocaba;19;Thais;PIX;5;Confirmada
+22;15/05/2026;Rayane;Campinas;São Paulo;23;Lucas;Cartão;1;Confirmada
+23;16/05/2026;Cintia;Itu;Jundiaí;24;Ana;Dinheiro;5;Finalizada
+24;17/05/2026;Sueli;Sorocaba;Itu;26;Everton;;1;Cancelada
+25;01/05/2026;Suelen;Campinas;Indaiatuba;65;Sulivan;PIX;5;Confirmada
+26;02/05/2026;Suelane;São Paulo;Campinas;34;Rayane;Cartão;5;Finalizada
+27;10/05/2026;Silvia;Jundiaí;Itu;25;Ricarda;PIX;5;Confirmada
+28;08/05/2026;Marcos;Itu;Sorocaba;36;Ricardo;Dinheiro;4;Finalizada
+29;05/05/2026;Denis;Indaiatuba;Campinas;45;Nothinger;PIX;5;Confirmada
+30;05/05/2026;Denise;Campinas;São Paulo;47;Renderson;Cartão;4;Finalizada
+31;01/05/2026;Daniela;Itu;Sorocaba;54;Jones;PIX;2;Confirmada
+32;01/05/2026;Lucas;Campinas;São Paulo;34;Wando;Cartão;2;Confirmada
+33;02/05/2026;Vanda;Itu;Jundiaí;12;Lucas;Dinheiro;5;Finalizada
+34;02/05/2026;Roberio;Sorocaba;Itu;23;Sonia;PIX;4;Cancelada
+35;03/05/2026;Fatima;Campinas;Indaiatuba;34;Felipe;PIX;5;Confirmada
+36;03/05/2026;Naruto;São Paulo;Campinas;45;Junior;Cartão;3;Finalizada
+37;04/05/2026;Wysla;Jundiaí;Itu;56;Lee;PIX;5;Confirmada
+38;04/05/2026;Vinicius;Itu;Sorocaba;67;Cintia;Dinheiro;2;Finalizada
+39;05/05/2026;Leticia;Indaiatuba;Campinas;23;Felix;PIX;5;Confirmada
+40;15/05/2026;Guilherme;Campinas;São Paulo;45;Rita;Cartão;4;Finalizada
+41;14/05/2026;Rodinei;Itu;Sorocaba;56;Nogueira;PIX;4;Confirmada
+42;12/03/2026;Philips;Campinas;São Paulo;32;Jacinto;Cartão;4;Confirmada
+43;11/05/2026;Rafael;Itu;Jundiaí;86;Sucinto;Dinheiro;5;Finalizada
+44;10/04/2026;Carlos;Sorocaba;Itu;54;Bernardes;PIX;3;Cancelada
+45;09/04/2026;Fernanda;Campinas;Indaiatuba;43;Fatima;PIX;5;Confirmada
+46;08/04/2026;Mariana;São Paulo;Campinas;32;Nunes;Cartão;3;Finalizada
+47;07/04/2026;Rafael;Jundiaí;Itu;12;Winderson;PIX;1;Confirmada
+48;07/04/2026;Carlos;Itu;Sorocaba;13;Monteiro;Dinheiro;4;Finalizada
+49;06/03/2026;Fernanda;Indaiatuba;Campinas;14;Cintia;PIX;2;Confirmada
+50;06/04/2026;Mariana;Campinas;São Paulo;25;Jonas;Cartão;4;Finalizada
+;;;;;;;;;
